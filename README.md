@@ -1,7 +1,7 @@
 # Three.js from a single photo
 
-For each prompt photo the newest supported model writes the draft and every later rewrite through the competition witness.
-Renders are checked against the photo after each round, and the returned module is tilted to the photo's viewpoint.
+For each prompt photo the newest supported model writes the first drafts and then rebuilds the module at its highest effort
+for most rounds, finishes with two patch rounds and stops after round 13; the result is tilted to the photo's viewpoint.
 When the photo shows a low object from above, the chosen module is pitched toward the camera before it is handed back
 (renders only, no model calls; `miner404/tilt.py`).
 
